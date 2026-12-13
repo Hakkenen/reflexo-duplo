@@ -1,0 +1,109 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reflexo Duplo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="game-container">
+
+        <header>
+            <h1>REFLEXO DUPLO</h1>
+            <p>Desafie seus reflexos!</p>
+        </header>
+
+        <section class="game-info">
+            <div>
+                <span>RECORDE</span>
+                <strong id="record">0</strong>
+            </div>
+
+            <div>
+                <span>PONTUAÇÃO</span>
+                <strong id="score">0</strong>
+            </div>
+
+            <div>
+                <span>FASE</span>
+                <strong id="level">1</strong>
+            </div>
+
+            <div>
+                <span>VIDAS</span>
+                <strong id="lives">3</strong>
+            </div>
+
+            <div>
+                <span>ACERTOS</span>
+                <strong id="phaseHits">0/10</strong>
+            </div>
+        </section>
+
+        <section class="light-board">
+
+            <h2>LUZ INDICADORA</h2>
+
+            <div class="timer-container">
+                <div id="timerBar"></div>
+            </div>
+
+            <div class="lights target-lights" id="targetLights">
+                <div class="light"></div>
+                <div class="light"></div>
+                <div class="light"></div>
+                <div class="light"></div>
+                <div class="light"></div>
+            </div>
+
+            <h2>SUA POSIÇÃO</h2>
+
+            <div class="lights player-lights" id="playerLights">
+                <div class="light active"></div>
+                <div class="light"></div>
+                <div class="light"></div>
+                <div class="light"></div>
+                <div class="light"></div>
+            </div>
+
+        </section>
+
+        <section class="controls">
+            <button id="leftButton">← ESQUERDA</button>
+            <button id="rightButton">DIREITA →</button>
+        </section>
+
+        <p id="message">Prepare-se para começar!</p>
+
+        <div class="game-actions">
+            <button id="startButton">INICIAR JOGO</button>
+            <button id="pauseButton" disabled>PAUSAR</button>
+        </div>
+
+        <!-- Tela inicial, pausa e Game Over -->
+        <div class="screen-overlay" id="gameOverlay">
+
+            <div class="overlay-content">
+
+                <h2 id="overlayTitle">REFLEXO DUPLO</h2>
+
+                <p id="overlayText">
+                    Use as setas do teclado ou os botões para
+                    alcançar a luz indicadora.
+                </p>
+
+                <button id="overlayButton">COMEÇAR</button>
+
+            </div>
+
+        </div>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
